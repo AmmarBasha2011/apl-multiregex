@@ -3,7 +3,7 @@
  "package": "multiregex",
  "version": "1.0.0",
  "title": "مكتبة multiregex للغة APL",
- "description": "مكتبة multiregex للغة APL. كلمات عربية للغة APL تلف حزمة multiregex.",
+ "description": "مطابقة تعبيرات نمطية متعددة بسرعة بأسماء عربية: المطابقات المسبقة وتشغيلها.",
  "entry": "multiregex_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
